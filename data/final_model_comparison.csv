@@ -1,11 +1,5 @@
-Category,Model,Target,AIC,RMSE,MAE,ARCH Effects in Resid.,Notes
-Classical,Simple Exp. Smoothing,Price,-,2379.08,1991.57,N/A,Naive baseline; no trend
-Classical,Holt's Double Smoothing,Price,-,1733.11,1398.89,N/A,Captures trend well
-Classical,Holt-Winters,Price,-,1618.33,1269.9,N/A,Weak seasonality in index
-Classical,"ARIMA(3,0,4)",Log-Return,10832.5,0.897,0.612,YES,Best classical mean model (RMSE/MAE scaled ×100 to match returns here)
-GARCH family,ARCH(10),Variance,9335.14,Not separately forecast-evaluated,—,N/A,ARCH order q=10 selected by AIC
-GARCH family,"GARCH(1,1)",Variance,9093.17,0.7364,0.5613,N/A,Standard workhorse; only model with rolling vol-forecast RMSE/MAE evaluated
-GARCH family,"EGARCH(1,1)",Variance,9181.34,Not separately forecast-evaluated,—,N/A,Asymmetric term not specified (o=1 omitted) — no leverage estimate from this fit
-GARCH family,"GJR-GARCH(1,1,1)",Variance,9093.17,Not separately forecast-evaluated,—,N/A,"★ Best by AIC/BIC; leverage confirmed (γ=0.147, p<0.001)"
-Regime,HMM (3 states),Regime,-,N/A,N/A,N/A,Maps states to real events; 3rd state sparsely populated
-Hybrid,"AR(3) + GJR-GARCH(1,1,1)",Mean + Var,9093.17,Not separately forecast-evaluated,—,N/A,★ Headline model — AIC identical to standalone GJR-GARCH fit; evaluated via VaR backtesting (Notebook 04) rather than point-forecast RMSE
+Model,Log-Likelihood,AIC,BIC,Num Params,nu (t dof),Persistence,ΔAIC,QLIKE,MSE (var vs r²),RMSE (σ vs |r|),MAE (σ vs |r|)
+"EGARCH(1,1,1)",-4531.27,9080.55,9135.79,9,8.84,0.9733,0.0,0.8382871945528899,6.998234195069421,0.7066964056206889,0.5340540001916325
+"GJR-GARCH(1,1,1)",-4537.58,9093.17,9148.41,9,8.85,0.9713,12.62,0.8770316663751063,7.298697359023053,0.7548029634861677,0.5748564575594178
+"GARCH(1,1)",-4582.93,9181.85,9230.96,8,7.74,0.9836,101.3,0.7400241692332276,7.099681510635979,0.7363854804924808,0.5613448906819072
+ARCH(10),-4595.58,9223.16,9321.37,16,7.37,0.7195,142.61,,,,
