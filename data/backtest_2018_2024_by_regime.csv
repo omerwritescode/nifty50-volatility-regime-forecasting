@@ -1,0 +1,25 @@
+Model,Conf,Regime (at origin),days,N,expected,rate_%,Kupiec p,low power (expected < 5)
+"GARCH(1,1)",99%,Calm,681,5,6.8,0.73,0.464,False
+"GARCH(1,1)",99%,Normal,452,8,4.5,1.77,0.138,True
+"GARCH(1,1)",99%,Elevated,394,7,3.9,1.78,0.163,True
+"GARCH(1,1)",99%,Stressed,195,7,2.0,3.59,0.005,True
+"GARCH(1,1)",95%,Calm,681,40,34.1,5.87,0.308,False
+"GARCH(1,1)",95%,Normal,452,24,22.6,5.31,0.765,False
+"GARCH(1,1)",95%,Elevated,394,27,19.7,6.85,0.109,False
+"GARCH(1,1)",95%,Stressed,195,13,9.8,6.67,0.308,False
+"EGARCH(1,1,1)",99%,Calm,681,7,6.8,1.03,0.942,False
+"EGARCH(1,1,1)",99%,Normal,452,5,4.5,1.11,0.823,True
+"EGARCH(1,1,1)",99%,Elevated,394,6,3.9,1.52,0.333,True
+"EGARCH(1,1,1)",99%,Stressed,195,8,2.0,4.1,0.001,True
+"EGARCH(1,1,1)",95%,Calm,681,33,34.1,4.85,0.853,False
+"EGARCH(1,1,1)",95%,Normal,452,23,22.6,5.09,0.931,False
+"EGARCH(1,1,1)",95%,Elevated,394,27,19.7,6.85,0.109,False
+"EGARCH(1,1,1)",95%,Stressed,195,16,9.8,8.21,0.059,False
+"GJR-GARCH(1,1,1)",99%,Calm,681,7,6.8,1.03,0.942,False
+"GJR-GARCH(1,1,1)",99%,Normal,452,6,4.5,1.33,0.505,True
+"GJR-GARCH(1,1,1)",99%,Elevated,394,6,3.9,1.52,0.333,True
+"GJR-GARCH(1,1,1)",99%,Stressed,195,7,2.0,3.59,0.005,True
+"GJR-GARCH(1,1,1)",95%,Calm,681,33,34.1,4.85,0.853,False
+"GJR-GARCH(1,1,1)",95%,Normal,452,24,22.6,5.31,0.765,False
+"GJR-GARCH(1,1,1)",95%,Elevated,394,25,19.7,6.35,0.239,False
+"GJR-GARCH(1,1,1)",95%,Stressed,195,13,9.8,6.67,0.308,False

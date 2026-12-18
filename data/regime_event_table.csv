@@ -1,0 +1,7 @@
+event,date,return that day %,VIX,regime on day,P(Stressed) on day,first P(Stressed)>0.5 (days from event),max P(Stressed) in window,first VIX≥20 (days from event)
+Taper Tantrum,2013-05-22,-0.32,17.7,Normal,0.0,none,0.0,23
+China Black Monday,2015-08-24,-6.1,28.1,Stressed,0.7,0,1.0,0
+IL&FS/DHFL sell-off,2018-09-21,-0.82,15.5,Calm,0.0,none,0.0,10
+WHO pandemic declaration,2020-03-11,0.07,31.6,Stressed,1.0,-6,1.0,-7
+Russia invades Ukraine,2022-02-24,-4.9,32.0,Stressed,1.0,-2,1.0,-8
+Election result,2024-06-04,-6.11,26.8,Stressed,1.0,-2,1.0,-10
