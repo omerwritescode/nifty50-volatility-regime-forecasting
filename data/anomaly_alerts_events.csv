@@ -1,0 +1,7 @@
+event,date,in scored period,"IF alerts in [0,+9]",IF first alert (days),"GARCH|z| alerts in [0,+9]",GARCH|z| first alert (days)
+Taper Tantrum,2013-05-22,False,,,,
+China Black Monday,2015-08-24,True,10.0,0.0,1.0,0.0
+IL&FS/DHFL sell-off,2018-09-21,True,2.0,8.0,2.0,8.0
+WHO pandemic declaration,2020-03-11,True,10.0,0.0,3.0,1.0
+Russia invades Ukraine,2022-02-24,True,1.0,0.0,1.0,0.0
+Election result,2024-06-04,True,10.0,0.0,1.0,0.0
